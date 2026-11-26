@@ -66,6 +66,7 @@ feature_row:
 | Isaac Zhong | German International School |
 | Haoxiang Zhu | Jesuit High School |
 | :one::one: [Chepenafa Springs Park](https://maps.app.goo.gl/e83tVuCVe18LgVMw7), Corvallis | |
+| Aiden Li | Crecent Valley High School |
 | Alena Li | Crescent Valley High School |
 | Sophia Qiu | Crescent Valley High School |
 | Mark Yeh | Crescent Valley High School |
