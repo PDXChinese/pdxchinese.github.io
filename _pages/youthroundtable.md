@@ -5,11 +5,11 @@ permalink: /youthroundtable/
 
 ![](https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/communities/youthroundtable_logo3)
 
-## 2025年俄勒冈华裔青少年圆桌会
-# 9th Annual Oregon Chinese Youth Roundtable
+## 2026年俄勒冈华裔青少年圆桌会
+# 10th Annual Oregon Chinese Youth Roundtable
 
 ## Date  
-12/28/2025 Sunday 11:30am - 4pm  
+12/27/2026 Sunday 11:30am - 4pm  
 
 ## Place  
 Hope Chinese Charter School ([3500 SW 104th Ave, Beaverton, OR 97005](https://www.google.com/maps/place/3500+SW+104th+Ave,+Beaverton,+OR+97005/@45.4946017,-122.7859877,17.23z/data=!4m6!3m5!1s0x54950eaa592b68cf:0x95f1a9e4aa037731!8m2!3d45.4946761!4d-122.7838146!16s%2Fg%2F11bw43ybzc?entry=ttu))  
@@ -26,10 +26,6 @@ Middle and high school students, college students, and college graduates
 
 ## Agenda
 
-### 11am - 11:30pm A song dedicated to OCC and community: *You're on my mind*
-
-Composed by Yu’er, a local high school student; performed by Tingting Hou, a local vocalist.
-
 ### 11:30am - 1pm: College & Post-Graduate Social Lunch Hour
 
 This space is reserved for college students and recent graduates. The questions on their minds and the challenges they face are very different from those they encountered in high school. A light lunch will be provided.
@@ -38,7 +34,7 @@ This space is reserved for college students and recent graduates. The questions 
 
 ### 1pm - 2pm: Award Ceremony and Social Mingling for All Participants
 
-Congratulations to [2025 Community Volunteer Service Award (CVSA) recipients](https://pdxchinese.org/pvsa/)! Medals and certificates will be presented to recipients with Portland Harmonics group performing *You Raise Me Up*.
+Congratulations to [2026 Community Volunteer Service Award (CVSA) recipients](https://pdxchinese.org/pvsa/)! Medals and certificates will be presented to recipients with Portland Harmonics group performing *You Raise Me Up*.
 
 ### 2pm - 4pm: Structured Roundtable Session for All Participants
 
