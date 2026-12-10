@@ -16,7 +16,7 @@ Hope Chinese Charter School ([3500 SW 104th Ave, Beaverton, OR 97005](https://ww
 
 **Parking:** Please park on the west side of the school building (in front of school main entrance), try not to park on the north side which is lodge's property.
 
-![](https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/activities/hope_map)
+![](https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/activities/hope_map2)
 
 ## Participants  
 Middle and high school students, college students, and college graduates  
