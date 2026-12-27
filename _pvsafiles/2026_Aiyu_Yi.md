@@ -1,13 +1,13 @@
 ---
 title: " "
 feature_row1:
-  - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Aiyi_Yi
+  - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Aiyu_Yi
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/activities/year_2026
 ---
 
 {% include feature_row id="feature_row1"%}
 
-# Aiyi Yi - Gold Award
+# Aiyu Yi - Gold Award
 
 **School: Westview High School**  
 **Category: Young Adults (16-25)**  
@@ -23,4 +23,4 @@ My involvement in competitive rowing, student organizations, and independent tec
 
 Ultimately, I see community service not simply as volunteering my time, but as finding ways to make my knowledge and experiences useful to others. As I prepare for college, I hope to continue bridging technology, research, and public service to develop solutions that are both innovative and accessible, while remaining actively involved in the communities that have supported my growth.
 
-Oregon Chinese Coalition is proud to recognize the volunteers who consistently take the time to make a difference in the lives of others. Therefore, it is a great honor to present the Community Volunteer Service Award (CVSA) to Sarah (Aiyi) Yi.
+Oregon Chinese Coalition is proud to recognize the volunteers who consistently take the time to make a difference in the lives of others. Therefore, it is a great honor to present the Community Volunteer Service Award (CVSA) to Sarah (Aiyu) Yi.

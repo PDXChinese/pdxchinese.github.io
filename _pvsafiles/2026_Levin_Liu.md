@@ -7,7 +7,7 @@ feature_row1:
 
 {% include feature_row id="feature_row1"%}
 
-# Levin Liu - Gold Award
+# Levin Liu - Silver Award
 
 **School: Sunset High School**  
 **Category: Teens (11-15)**  
