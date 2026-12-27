@@ -32,7 +32,7 @@ feature_row2:
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Avery_Neice/'>Avery Neice, Lake Oswego High School (Gold Award)</a></p>"
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Owen_Ni
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Owen_Ni/'>Owen Ni, Lake Oswego High School (Gold Award)</a></p>"
-  - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Erin_Qiu2
+  - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Erin_Qiu
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Erin_Qiu/'>Erin Qiu, Stoller Middle School (Gold Award)</a></p>"
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Austin_Tang
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Austin_Tang/'>Austin Tang, Westview High School (Gold Award)</a></p>"
