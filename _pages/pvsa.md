@@ -58,8 +58,8 @@ feature_row2:
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Seline_Dai/'>Seline Dai, Stoller Middle School (Silver Award)</a></p>"
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Levin_Liu
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Levin_Liu/'>Levin Liu, Sunset High School (Silver Award)</a></p>"
-    - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Yuming_Tao
-      excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Yuming_Tao/'>Yuming Tao, Springville Elementary School (Silver Award)</a></p>"
+  - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Yuming_Tao
+    excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Yuming_Tao/'>Yuming Tao, Springville Elementary School (Silver Award)</a></p>"
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Brady_Zhang
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Brady_Zhang/'>Brady Zhang, Findley Elementary (Silver Award)</a></p>"
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Bella_Lin
