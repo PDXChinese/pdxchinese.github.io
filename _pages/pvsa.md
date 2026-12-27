@@ -52,7 +52,7 @@ feature_row2:
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Lucas_Zhang/'>Lucas Zhang, Catlin Gabel School (Gold Award)</a></p>"
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Derek_Zhao
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Derek_Zhao/'>Derek Zhao, Lake Oswego High School (Gold Award)</a></p>"
-  - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/cvsa_blank
+  - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Haoxiang_Zhu
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Haoxiang_Zhu/'>Haoxiang Zhu, Jesuit High School (Gold Award)</a></p>"
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Seline_Dai
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Seline_Dai/'>Seline Dai, Stoller Middle School (Silver Award)</a></p>"
