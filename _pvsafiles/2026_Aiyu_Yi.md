@@ -21,6 +21,6 @@ Demonstrating extraordinary versatility, Sarah serves as Co-President—former C
 
 My involvement in competitive rowing, student organizations, and independent technology projects has also strengthened my understanding of teamwork, perseverance, and leadership. Whether mentoring younger students, collaborating with researchers, or organizing community initiatives, I have come to recognize that meaningful contributions often emerge from combining different skills and perspectives.
 
-Ultimately, I see community service not simply as volunteering my time, but as finding ways to make my knowledge and experiences useful to others. As I prepare for college, I hope to continue bridging technology, research, and public service to develop solutions that are both innovative and accessible, while remaining actively involved in the communities that have supported my growth."
+Ultimately, I see community service not simply as volunteering my time, but as finding ways to make my knowledge and experiences useful to others. As I prepare for college, I hope to continue bridging technology, research, and public service to develop solutions that are both innovative and accessible, while remaining actively involved in the communities that have supported my growth.
 
 Oregon Chinese Coalition is proud to recognize the volunteers who consistently take the time to make a difference in the lives of others. Therefore, it is a great honor to present the Community Volunteer Service Award (CVSA) to Sarah (Aiyi) Yi.
