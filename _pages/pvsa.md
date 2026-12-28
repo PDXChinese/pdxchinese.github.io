@@ -43,7 +43,7 @@ feature_row2:
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Aiyu_Yi
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Aiyu_Yi/'>Aiyu Yi, Westview High School (Gold Award)</a></p>"
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Benjamin_Zhang
-    excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Benjamin_Zhang/'>Benjamin Zhang, Westview Middle School (Gold Award)</a></p>"
+    excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Benjamin_Zhang/'>Benjamin Zhang, Westview High School (Gold Award)</a></p>"
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Bryan_Zhang
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Bryan_Zhang/'>Bryan Zhang, Westview High School (Gold Award)</a></p>"
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Chloe_Zhang
@@ -61,7 +61,7 @@ feature_row2:
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Yuming_Tao
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Yuming_Tao/'>Yuming Tao, Springville Elementary School (Silver Award)</a></p>"
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Brady_Zhang
-    excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Brady_Zhang/'>Brady Zhang, Findley Elementary (Silver Award)</a></p>"
+    excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Brady_Zhang/'>Brady Zhang, Tumwater Middle School (Silver Award)</a></p>"
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Bella_Lin
     excerpt: "<p><a href='http://pdxchinese.org/pvsafiles/2026_Bella_Lin/'>Bella Lin, Westview High School (Bronze Award)</a></p>"
   - image_path: https://res.cloudinary.com/dhngj18do/image/upload/f_auto,q_auto/v1/images/pvsa/2026_Jason_Lin
